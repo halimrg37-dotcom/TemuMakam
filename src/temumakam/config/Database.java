@@ -8,6 +8,19 @@ package temumakam.config;
  *
  * @author ASUS
  */
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
 public class Database {
-    
-}
+    private static final String URL ="jdbc:postgresql://localhost:5432/db_kebunbinatang";
+    private static final String USER = "postgres";
+    private static final String PASS = "iqbomziz215";
+    public static Connection getConnection() {
+    try {
+        return DriverManager.getConnection(URL, USER, PASS);
+    } catch (SQLException e) {
+    System.out.println("Koneksi gagal: " + e.getMessage());
+    return null;
+    }
+   }}
