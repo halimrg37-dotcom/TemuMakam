@@ -139,7 +139,7 @@ public class AdminKuburan extends javax.swing.JFrame {
                 {null, null, null, null}
             },
             new String [] {
-                "Tanggal", "Jam", "Lokasi", "Sisa Lahan"
+                "Tanggal", "Jam", "Blok/Kategori", "Sisa Lahan"
             }
         ) {
             boolean[] canEdit = new boolean [] {
